@@ -1,0 +1,91 @@
+{
+  "Class 8": {
+    "image": "https://images.unsplash.com/photo-1588072432836-e10032774350",
+    "desc": "Strong foundation program for future toppers.",
+    "subjects": ["Maths", "Science", "English"],
+    "features": ["Weekly Tests", "Doubt Sessions", "Homework Tracking"],
+    "teachers": [
+      {
+        "name": "Mr. Sharma",
+        "exp": "5 yrs",
+        "img": "https://randomuser.me/api/portraits/men/32.jpg"
+      },
+      {
+        "name": "Ms. Neha",
+        "exp": "4 yrs",
+        "img": "https://randomuser.me/api/portraits/women/44.jpg"
+      }
+    ]
+  },
+
+  "Class 9": {
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "desc": "Concept building with regular assessments.",
+    "subjects": ["Maths", "Science", "English"],
+    "features": ["Weekly Tests", "Concept Clarity", "Assignments"],
+    "teachers": [
+      {
+        "name": "Mr. Raj",
+        "exp": "6 yrs",
+        "img": "https://randomuser.me/api/portraits/men/45.jpg"
+      }
+    ]
+  },
+
+  "Class 10": {
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    "desc": "Board exam focused batch with proven results.",
+    "subjects": ["Maths", "Science", "SST"],
+    "features": ["Full Syllabus", "Test Series", "Revision Plan"],
+    "teachers": [
+      {
+        "name": "Mr. Verma",
+        "exp": "8 yrs",
+        "img": "https://randomuser.me/api/portraits/men/65.jpg"
+      }
+    ]
+  },
+
+    "Class 11": {
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    "desc": "Base bulding for 12 Boards exam focused batch with proven results.",
+    "subjects": ["Physics", "Chemistry", "Maths"],
+    "features": ["Full Syllabus", "Test Series", "Revision Plan"],
+    "teachers": [
+      {
+        "name": "Mr. Verma",
+        "exp": "8 yrs",
+        "img": "https://randomuser.me/api/portraits/men/65.jpg"
+      }
+    ]
+  },
+
+      "Class 12": {
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    "desc": "12 Boards exam focused batch with proven results.",
+    "subjects": ["Physics", "Chemistry", "Maths"],
+    "features": ["Full Syllabus", "Test Series", "Revision Plan"],
+    "teachers": [
+      {
+        "name": "Mr. Verma",
+        "exp": "8 yrs",
+        "img": "https://randomuser.me/api/portraits/men/65.jpg"
+      }
+    ]
+  },
+
+    "JEE 2026 Batch": {
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    "desc": "Board exam focused batch with proven results.",
+    "subjects": ["Maths", "Science", "SST"],
+    "features": ["Full Syllabus", "Test Series", "Revision Plan"],
+    "teachers": [
+      {
+        "name": "Mr. Verma",
+        "exp": "8 yrs",
+        "img": "https://randomuser.me/api/portraits/men/65.jpg"
+      }
+    ]
+  }
+}
+

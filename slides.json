@@ -1,0 +1,47 @@
+{
+   "Class 10 New Batch": {
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+    "desc": "Board exam focused batch with proven results.",
+    "subjects": ["Maths", "Science", "SST"],
+    "features": ["Full Syllabus", "Test Series", "Revision Plan"],
+    "teachers": [
+      {
+        "name": "Mr. Verma",
+        "exp": "8 yrs",
+        "img": "https://randomuser.me/api/portraits/men/65.jpg"
+      }
+    ]
+  },
+
+  "Class 11 New Batch": {
+  "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+  "desc": "Start strong with PCM/PCB foundation & competitive preparation.",
+  "subjects": ["Physics", "Chemistry", "Maths / Biology"],
+  "duration": "11 Months",
+  "batchMode": "Hybrid",
+  "features": ["Concept Building", "Weekly Tests", "Doubt Sessions"],
+  "teachers": [
+    {
+      "name": "Mr. Raj",
+      "exp": "6 yrs",
+      "img": "https://randomuser.me/api/portraits/men/45.jpg"
+    }
+  ]
+},
+
+"Class 12 New Batch": {
+  "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644",
+  "desc": "Boards + JEE/NEET focused batch with revision & test strategy.",
+  "subjects": ["Physics", "Chemistry", "Maths / Biology"],
+  "duration": "10 Months",
+  "batchMode": "Offline + Online",
+  "features": ["Full Syllabus", "Revision Plan", "Mock Tests"],
+  "teachers": [
+    {
+      "name": "Ms. Neha",
+      "exp": "5 yrs",
+      "img": "https://randomuser.me/api/portraits/women/44.jpg"
+    }
+  ]
+}
+}

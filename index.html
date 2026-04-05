@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidyanjali Coaching Institute</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="logo">
+            Vidyanjali Coaching<span>Institute</span>
+        </div>
+
+        <!-- Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" class="nav-item" data-target="home">Home</a></li>
+            <li><a href="#" class="nav-item" data-target="classes">Batches</a></li>
+            <li><a href="#" class="nav-item" data-target="about">About</a></li>
+            <li><a href="#" class="nav-item" data-target="contact">Contact us</a></li>
+        </ul>
+
+        <!-- Button
+        <button class="student-btn" id="studentBtn"  onclick="window.location.href='student.html'">Student</button>
+          -->
+        <a href="tel:70267 87326" class="call-btn">
+     <i class="fas fa-phone"></i>
+    <span>Call</span>
+</a>
+        <!-- Mobile -->
+        <div class="menu-toggle" id="menuToggle">☰</div>
+
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="slider-box">
+
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <div class="hero-left">
+                <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="JEE Batch">
+            </div>
+            <div class="hero-right">
+                <h1>Class 10 New Batch</h1>
+                <p>Complete preparation with daily classes, doubt solving & test series.</p>
+
+                <div class="batch-info">
+                    <span>Duration: 12 Months</span>
+                    <span>Mode: Offline + Online</span>
+                </div>
+
+                <button class="hero-btn">View Details</button>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <div class="hero-left">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="NEET Batch">
+            </div>
+            <div class="hero-right">
+                <h1>Class 11 New Batch</h1>
+                <p>Focused biology + physics + chemistry with expert mentorship.</p>
+
+                <div class="batch-info">
+                    <span>Duration: 10 Months</span>
+                    <span>Mode: Hybrid</span>
+                </div>
+
+                <button class="hero-btn">View Details</button>
+            </div>
+        </div>
+
+<!-- Slide 4 -->
+<div class="slide">
+    <div class="hero-left">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="Class 12 Batch">
+    </div>
+    <div class="hero-right">
+        <h1>Class 12 New Batch</h1>
+        <p>Boards + JEE/NEET focused batch with revision & test strategy.</p>
+
+        <div class="batch-info">
+            <span>Duration: 10 Months</span>
+            <span>Mode: Offline + Online</span>
+        </div>
+
+        <button class="hero-btn">View Details</button>
+    </div>
+</div>
+
+
+        <!-- Arrows -->
+        <button class="arrow left" id="prevBtn">&#10094;</button>
+        <button class="arrow right" id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <!-- Dots -->
+   <div class="slider-controls">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+</div>
+</section>
+
+<!--classes-->
+<section class="classes" id="classes">
+    <h2 class="section-title">Get Started</h2>
+    <p class="section-subtitle">Choose your class and begin your journey with expert guidance</p>
+
+    <div class="class-container">
+
+        <div class="class-card">
+            <div class="badge">Foundation</div>
+            <h3>Class 8</h3>
+            <p>Strong basics in Maths & Science to build confidence.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="class-card">
+            <div class="badge">Concept</div>
+            <h3>Class 9</h3>
+            <p>Deep understanding with tests & doubt sessions.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="class-card highlight">
+            <div class="badge">Popular</div>
+            <h3>Class 10</h3>
+            <p>Full board preparation with proven strategies.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="class-card">
+            <div class="badge">Advanced</div>
+            <h3>Class 11</h3>
+            <p>Start JEE/NEET preparation with expert teachers.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="class-card">
+            <div class="badge">Target</div>
+            <h3>Class 12</h3>
+            <p>Boards + competitive exams mastery program.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+</section>
+
+<!--toppers-->
+<section class="toppers">
+    <h2 class="section-title">Our Toppers</h2>
+    <p class="section-subtitle">Real results from our students</p>
+
+    <div class="toppers-container">
+
+        <div class="topper-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+            <h3>Rahul Sharma</h3>
+            <p class="score">98%</p>
+            <p>Subject: PCM</p>
+            <p>Batch: JEE 2025</p>
+            <p>Session: 2024-25</p>
+        </div>
+
+        <div class="topper-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+            <h3>Anjali Verma</h3>
+            <p class="score">97.5%</p>
+            <p>Subject: PCB</p>
+            <p>Batch: NEET 2025</p>
+            <p>Session: 2024-25</p>
+        </div>
+
+        <div class="topper-card">
+            <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="">
+            <h3>Aman Gupta</h3>
+            <p class="score">96%</p>
+            <p>Subject: Maths</p>
+            <p>Batch: Class 10</p>
+            <p>Session: 2024-25</p>
+        </div>
+
+        <div class="topper-card">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+            <h3>Priya Singh</h3>
+            <p class="score">95%</p>
+            <p>Subject: Science</p>
+            <p>Batch: Class 9</p>
+            <p>Session: 2024-25</p>
+        </div>
+
+    </div>
+</section>
+
+<!--about us-->
+<section class="about" id="about">
+
+    <!-- Row 1 -->
+    <div class="about-row">
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="">
+        </div>
+        <div class="about-text">
+            <h2>About BFA Academy</h2>
+            <p>
+                We are dedicated to providing quality education with a focus on concept clarity,
+                regular practice, and personalized mentorship. Our goal is to help students
+                achieve academic excellence and crack competitive exams with confidence.
+            </p>
+        </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="about-row reverse">
+        <div class="about-img">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyj-wxJQMm_TDIAld05MiOCpLbeblqoLVZMQ&s" alt="">
+        </div>
+        <div class="about-text">
+            <h2>Why Choose Us?</h2>
+            <p>
+                Experienced faculty, structured study plans, doubt-solving sessions,
+                and regular test analysis ensure that every student performs at their best.
+                We focus on results, discipline, and continuous improvement.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<!--contact-->
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <h2 class="section-title">Get in Touch</h2>
+  <p class="section-subtitle">Connect with us on social media or send us a message</p>
+
+  <div class="contact-container">
+
+    <!-- Social Links -->
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/9718690926" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="text" name="subject" placeholder="Subject" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+
+  </div>
+</section>
+<!-- Class Detail Full Screen Modal -->
+<div class="class-modal" id="classModal">
+
+
+    <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <!-- Left -->
+        <div class="modal-left">
+            <img id="modalImage" src="" alt="">
+        </div>
+
+        <!-- Right -->
+        <div class="modal-right">
+            <h2 id="modalTitle"></h2>
+
+            <p class="modal-desc" id="modalDesc"></p>
+
+            <!-- Subjects -->
+            <h4>Subjects</h4>
+            <ul id="modalSubjects"></ul>
+
+            <!-- Teachers -->
+            <h4>Our Teachers</h4>
+            <div class="teachers" id="modalTeachers"></div>
+
+            <!-- Features -->
+            <h4>Batch Features</h4>
+            <ul id="modalFeatures"></ul>
+
+            <!-- CTA -->
+            <a id="whatsappBtn" target="_blank" class="whatsapp-btn">
+                <i class="fa-brands fa-whatsapp"></i> Enquire Now
+            </a>
+        </div>
+
+    </div>
+</div>
+<!-- Location Button -->
+<div class="location-wrapper">
+    
+    <div class="location-popup" id="locationPopup">
+        <span class="close-location" id="closeLocation">&times;</span>
+
+        <h4>Our Location</h4>
+        <p>Vidyanjali Coaching Institute,<br>27/34, Street 10, 60 Feet Rd, opposite to Tiwari doodh Bhandar, M.S Park, Vishwas Nagar, Shahdara, Delhi, 110032</p>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.339460828308!2d77.19947719999998!3d28.64955279999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfdfc57ae1047%3A0xe9567fe8b5e73e40!2sVidyanjali%20Coaching%20Institute!5e0!3m2!1sen!2sin!4v1775386808920!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <a href="#" class="location-float" id="locationBtn">
+        <i class="fas fa-map-marker-alt"></i>
+    </a>
+
+</div>
+
+<!--whatsapp icon-->
+<a href="https://wa.me/7026787326?text=Hey%20please%20give%20me%20the%20details%20about%20Batches"
+   class="whatsapp-float"
+   target="_blank">
+   <i class="fab fa-whatsapp"></i>
+</a>
+    <script src="script.js"></script>
+</body>
+</html>
